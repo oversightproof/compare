@@ -1,0 +1,56 @@
+# The public test suite (tests/) and the conformance kit's own tests (conformance/tests/), on every
+# supported Python and operating system.
+#
+# Stock Python, and no Python package installed, matching verify.py's promise that a recipient
+# needs nothing but the interpreter. Node.js is set up for the browser page's tests only: they run
+# its checks under node and compare them with verify.py's, and open the page in the runner's
+# preinstalled Chrome. Every action is pinned by full commit SHA (its version in the comment); the
+# token is read-only and is not kept in the checkout.
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions: read-all
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: test (${{ matrix.os }}, py${{ matrix.python-version }})
+    runs-on: ${{ matrix.os }}
+    # 30, not 15: the browser page's parity run checks 1,000 seeded kits with verify.py and the
+    # page each; measured on a Windows desktop it takes about four minutes.
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7.2.0
+        with:
+          node-version: "24"
+
+      - name: The published kit verifies
+        run: python verify.py examples/kit/reference_packet
+
+      - name: The test suite (unittest, nothing installed)
+        run: python -m unittest discover -s tests -v
+
+      - name: The conformance kit's tests (unittest, nothing installed)
+        run: python -m unittest discover -s conformance/tests -v

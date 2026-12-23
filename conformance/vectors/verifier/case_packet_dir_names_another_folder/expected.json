@@ -1,0 +1,5 @@
+{
+  "args": [],
+  "from": "the public test suite, kitcases.py CASES['packet_dir_names_another_folder']",
+  "verdict": "FAIL"
+}

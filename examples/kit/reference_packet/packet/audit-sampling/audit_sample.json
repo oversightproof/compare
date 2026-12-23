@@ -1,0 +1,249 @@
+{
+  "achieved_margin": 0.094591,
+  "achieved_sample_size": 23,
+  "census_reason": "",
+  "confidence": 0.95,
+  "disclaimer": "Advisory only. Accountable owners remain the source of truth for auto-approval policy and outcomes. This audit sample supports retrospective human spot-check; it does not certify the whole population, and escapes are a lagging signal. All data is synthetic.",
+  "entries": [
+    {
+      "auto_rule_id": "AR-appeal",
+      "downstream_outcome": "none",
+      "entry_id": "S-86c0ff189259ed2b",
+      "is_escape": false,
+      "item_id": "TF-AUTO-A01",
+      "item_type": "account_appeal",
+      "stratum": "account_appeal"
+    },
+    {
+      "auto_rule_id": "AR-appeal",
+      "downstream_outcome": "none",
+      "entry_id": "S-787e8a8438c11b69",
+      "is_escape": false,
+      "item_id": "TF-AUTO-A02",
+      "item_type": "account_appeal",
+      "stratum": "account_appeal"
+    },
+    {
+      "auto_rule_id": "AR-appeal",
+      "downstream_outcome": "none",
+      "entry_id": "S-5a7292ae3a2d9f96",
+      "is_escape": false,
+      "item_id": "TF-AUTO-A03",
+      "item_type": "account_appeal",
+      "stratum": "account_appeal"
+    },
+    {
+      "auto_rule_id": "AR-appeal",
+      "downstream_outcome": "none",
+      "entry_id": "S-0ac31edaa6923c60",
+      "is_escape": false,
+      "item_id": "TF-AUTO-A04",
+      "item_type": "account_appeal",
+      "stratum": "account_appeal"
+    },
+    {
+      "auto_rule_id": "AR-appeal",
+      "downstream_outcome": "none",
+      "entry_id": "S-7e036cb774f51741",
+      "is_escape": false,
+      "item_id": "TF-AUTO-A05",
+      "item_type": "account_appeal",
+      "stratum": "account_appeal"
+    },
+    {
+      "auto_rule_id": "AR-content",
+      "downstream_outcome": "none",
+      "entry_id": "S-93f362ade56d763f",
+      "is_escape": false,
+      "item_id": "TF-AUTO-C01",
+      "item_type": "content_flag",
+      "stratum": "content_flag"
+    },
+    {
+      "auto_rule_id": "AR-content",
+      "downstream_outcome": "none",
+      "entry_id": "S-e3238ed2255ba0e1",
+      "is_escape": false,
+      "item_id": "TF-AUTO-C02",
+      "item_type": "content_flag",
+      "stratum": "content_flag"
+    },
+    {
+      "auto_rule_id": "AR-content",
+      "downstream_outcome": "none",
+      "entry_id": "S-8de144f6f7cd07b7",
+      "is_escape": false,
+      "item_id": "TF-AUTO-C03",
+      "item_type": "content_flag",
+      "stratum": "content_flag"
+    },
+    {
+      "auto_rule_id": "AR-content",
+      "downstream_outcome": "none",
+      "entry_id": "S-068fe24f01300c35",
+      "is_escape": false,
+      "item_id": "TF-AUTO-C04",
+      "item_type": "content_flag",
+      "stratum": "content_flag"
+    },
+    {
+      "auto_rule_id": "AR-content",
+      "downstream_outcome": "none",
+      "entry_id": "S-887d691b936a2337",
+      "is_escape": false,
+      "item_id": "TF-AUTO-C06",
+      "item_type": "content_flag",
+      "stratum": "content_flag"
+    },
+    {
+      "auto_rule_id": "AR-content",
+      "downstream_outcome": "none",
+      "entry_id": "S-2a839d01466053b0",
+      "is_escape": false,
+      "item_id": "TF-AUTO-C07",
+      "item_type": "content_flag",
+      "stratum": "content_flag"
+    },
+    {
+      "auto_rule_id": "AR-content",
+      "downstream_outcome": "none",
+      "entry_id": "S-b8dad812c948892d",
+      "is_escape": false,
+      "item_id": "TF-AUTO-C08",
+      "item_type": "content_flag",
+      "stratum": "content_flag"
+    },
+    {
+      "auto_rule_id": "AR-content",
+      "downstream_outcome": "none",
+      "entry_id": "S-ac0b6ee4db1f7de2",
+      "is_escape": false,
+      "item_id": "TF-AUTO-C10",
+      "item_type": "content_flag",
+      "stratum": "content_flag"
+    },
+    {
+      "auto_rule_id": "AR-content",
+      "downstream_outcome": "none",
+      "entry_id": "S-2b650b29f64b8d2f",
+      "is_escape": false,
+      "item_id": "TF-AUTO-C11",
+      "item_type": "content_flag",
+      "stratum": "content_flag"
+    },
+    {
+      "auto_rule_id": "AR-content",
+      "downstream_outcome": "none",
+      "entry_id": "S-d4df844151d5c31f",
+      "is_escape": false,
+      "item_id": "TF-AUTO-C12",
+      "item_type": "content_flag",
+      "stratum": "content_flag"
+    },
+    {
+      "auto_rule_id": "AR-payment",
+      "downstream_outcome": "none",
+      "entry_id": "S-3e29ad03a4877f87",
+      "is_escape": false,
+      "item_id": "TF-AUTO-P01",
+      "item_type": "payment_hold",
+      "stratum": "payment_hold"
+    },
+    {
+      "auto_rule_id": "AR-payment",
+      "downstream_outcome": "none",
+      "entry_id": "S-a4b39e0bde02d9ac",
+      "is_escape": false,
+      "item_id": "TF-AUTO-P02",
+      "item_type": "payment_hold",
+      "stratum": "payment_hold"
+    },
+    {
+      "auto_rule_id": "AR-payment",
+      "downstream_outcome": "none",
+      "entry_id": "S-176a44dba7252b53",
+      "is_escape": false,
+      "item_id": "TF-AUTO-P03",
+      "item_type": "payment_hold",
+      "stratum": "payment_hold"
+    },
+    {
+      "auto_rule_id": "AR-payment",
+      "downstream_outcome": "none",
+      "entry_id": "S-09d4cb14eb79aa48",
+      "is_escape": false,
+      "item_id": "TF-AUTO-P04",
+      "item_type": "payment_hold",
+      "stratum": "payment_hold"
+    },
+    {
+      "auto_rule_id": "AR-payment",
+      "downstream_outcome": "none",
+      "entry_id": "S-838a67ca62db3ea5",
+      "is_escape": false,
+      "item_id": "TF-AUTO-P06",
+      "item_type": "payment_hold",
+      "stratum": "payment_hold"
+    },
+    {
+      "auto_rule_id": "AR-payment",
+      "downstream_outcome": "none",
+      "entry_id": "S-9f3fada1aa981293",
+      "is_escape": false,
+      "item_id": "TF-AUTO-P07",
+      "item_type": "payment_hold",
+      "stratum": "payment_hold"
+    },
+    {
+      "auto_rule_id": "AR-payment",
+      "downstream_outcome": "none",
+      "entry_id": "S-d69b1afcaeb13cd4",
+      "is_escape": false,
+      "item_id": "TF-AUTO-P08",
+      "item_type": "payment_hold",
+      "stratum": "payment_hold"
+    },
+    {
+      "auto_rule_id": "AR-payment",
+      "downstream_outcome": "none",
+      "entry_id": "S-1bae5c7db7d47a18",
+      "is_escape": false,
+      "item_id": "TF-AUTO-P09",
+      "item_type": "payment_hold",
+      "stratum": "payment_hold"
+    }
+  ],
+  "is_census": false,
+  "method": "systematic",
+  "population": 29,
+  "report": "audit_sample",
+  "selection": "even_spaced",
+  "strata": [
+    {
+      "population": 6,
+      "selected": 5,
+      "stratum": "account_appeal",
+      "stride": null,
+      "target": 5
+    },
+    {
+      "population": 13,
+      "selected": 10,
+      "stratum": "content_flag",
+      "stride": null,
+      "target": 10
+    },
+    {
+      "population": 10,
+      "selected": 8,
+      "stratum": "payment_hold",
+      "stride": null,
+      "target": 8
+    }
+  ],
+  "stratify_by": [
+    "item_type"
+  ],
+  "target_margin": 0.1,
+  "target_sample_size": 23
+}
