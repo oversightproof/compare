@@ -15,6 +15,11 @@ own producer or verifier. A writer SDK for the agent action log format is planne
 yet. The verifier reports whether a packet's files match its manifest and a root hash — the one recorded in
 the kit, or one you received separately; it has no opinion about what the packet says.
 
+Beside those, [resources/](resources/README.md) holds plain documents for people who receive, request
+or prepare evidence of human oversight: questions to ask, checklists, a glossary and a note to send
+with a packet. They have their own licenses. OversightProof itself is described at
+<https://www.oversightproof.com>.
+
 To report a problem or propose a change, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 OversightProof is **advisory**. It does not make legal, regulatory, or compliance determinations,
@@ -190,6 +195,8 @@ registered with, and Python 3.13 must already be in the runner's tool cache, whe
 
 - `verify.py` — the standalone verifier. Standard library only, no installation, no network use.
 - `LICENSE` — the Apache License, Version 2.0, the grant for everything here.
+- `resources/` — plain documents for people who receive, request or prepare evidence. `LICENSE` does
+  not cover them: each ends with its own license line. See `resources/README.md`.
 - `verify.html` — the browser verifier: the same checks and the same output as `verify.py`,
   in one page that sends nothing. It cannot detect links and does not read timestamp files.
 - `web/verify-core.js` — the page's checks, the readable source of its first script.
@@ -290,12 +297,14 @@ in the private repository fails the build if an import of the engine is ever add
 
 ## License
 
-Apache License, Version 2.0, for everything in this repository — the verifier, the format
-documents, the schemas and the vectors. The engine that produces evidence packets is a separate
-product: it is proprietary, its source can be inspected on request under a confidentiality
-agreement, and it is not part of this repository.
+Apache License, Version 2.0, for everything in this repository except `resources/` — the verifier,
+the format documents, the schemas and the vectors. Each document in `resources/` ends with its own
+license line, and `resources/LICENSE` is the text of CC BY 4.0, which most of them use. The engine
+that produces evidence packets is a separate product: it is proprietary, its source can be inspected
+on request under a confidentiality agreement, and it is not part of this repository.
 
 ## Where this comes from
 
 These files are maintained in a private repository and published here from a manifest that names
-each one. The copy here is refreshed when the verifier or one of the formats changes.
+each one. The copy here is refreshed when the verifier or one of the formats changes. The exception
+is `resources/` and its test, `tests/test_resources.py`, which are maintained here.

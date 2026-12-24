@@ -8,6 +8,11 @@ repository, or a change made here directly.
 The maintainer tags releases. A release is identified by its tag and the commit the tag points
 to; the entry below with the same date is its release notes. Until a tag exists, use a commit.
 
+## Unreleased
+
+- `resources/`, plain documents for people who receive, request or prepare evidence: questions to
+  ask, checklists, a glossary and a note to send with a packet. They have their own licenses.
+
 ## 2026-12-22
 
 Release 1.0.2. The first release in this repository.

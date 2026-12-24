@@ -17,7 +17,8 @@ describes.
 
 Open a pull request. This repository is published from a separate source, so a pull request is how
 a change is proposed here: an accepted change is applied at that source and arrives in this
-repository with the next export, and the pull request is closed with a note saying so.
+repository with the next export, and the pull request is closed with a note saying so. Changes to
+`resources/` are the exception: they are accepted here directly.
 
 ## What a change needs
 
