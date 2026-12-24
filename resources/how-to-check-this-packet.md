@@ -10,7 +10,7 @@ From [your organization], [date]
 You have received an evidence packet about [what the packet covers]. It is in the folder
 `[kit folder]`. It was made with OversightProof, which turns an organization's own review records
 into evidence that other people can check. This note shows how to check, on your own computer, that
-nothing in the packet has changed. The check is free and needs no account.
+the reports in the packet have not changed. The check is free and needs no account.
 
 ## Before you start
 
@@ -70,8 +70,8 @@ You need Python 3.11 or later, and nothing else. In the steps below, type `pytho
 
 ## What PASS means
 
-No file in the packet has changed since its code was made, and this is the packet that code belongs
-to.
+Every file the packet's manifest lists is unchanged since the code was made, and this is the packet
+that code belongs to. The manifest is the packet's own list of its files.
 
 PASS does **not** mean that:
 
@@ -81,7 +81,8 @@ PASS does **not** mean that:
 - the human review was adequate, or any regulation has been met. That judgment belongs to the
   accountable owner.
 
-Read the rest of the first line, and the lines below it:
+Read the rest of the first line, and the lines below it. They give the number of files checked and
+the root, which should be your code. You may also see:
 
 - **`PASS (internally consistent)`** means the check ran without the code. It shows only that the
   packet agrees with itself, which someone who altered it could arrange. Add the code and check
@@ -89,20 +90,21 @@ Read the rest of the first line, and the lines below it:
 - **`PASS with redaction`** means the sender withheld the records behind the packet. Every other
   file was checked.
 - **`header:`** says that the code does not cover the date and format version written in the
-  packet's manifest, its list of files. Someone could change those two without changing the code.
+  manifest. Someone could change those two, and the separate hash of them called `header_sha256`,
+  without changing the code.
 - **`not checked:`** names a file that is in the folder but outside the packet. PASS says nothing
-  about it, or about four files that come with every kit and are not listed: `LICENSE`,
-  `VERIFY.md`, `provenance.json` and `verify.py`.
+  about it. Four files are never checked and never named here: `LICENSE`, `VERIFY.md`,
+  `provenance.json` and `verify.py`.
 
 ## If you do not see PASS
 
 - **It says the root must be 64 characters.** Nothing was checked. The code is incomplete or
   mistyped, or the brackets are still there.
-- **It says FAIL and that the root does not match the one you supplied.** Compare your code with the
-  one you were sent, character by character. If they are the same, this is not the packet the code
-  belongs to.
-- **It says FAIL and names a file.** That file has changed, or is missing or extra. The check does
-  not say who changed it, or why.
+- **It says FAIL and names a file.** That file has changed, or is missing or extra. Lines that say
+  the root does not match follow from it. The check does not say who changed the file, or why.
+- **It says FAIL, names no file, and says the root does not match the one you supplied.** Compare
+  your code with the one you were sent, character by character. If they are the same, this is not the
+  packet the code belongs to.
 
 Do not rely on a packet that fails. Tell [contact] what the check printed.
 

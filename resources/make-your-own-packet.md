@@ -52,10 +52,12 @@ and replace it with these:
 **One thing is still missing.** The new hash covers `as_of`, which is a time. The format rewrites
 every time into one form before hashing it, and the small producer does not. That does no harm in
 this guide, because the input already uses that form: `2026-03-31T00:00:00Z`. With a time written
-any other way, such as with another offset or with no `Z`, your packet would FAIL. Before you use
-your own data, add the rule in
+any other way, such as with another offset or with no `Z`, your packet would FAIL, and the message
+would say that a header field was changed after the packet was written. Before you use your own data,
+add the rule in
 [section 1.2 of the specification](../docs/v1/integrity_manifest_spec.md#12-timestamp-normalization)
-to `content_hash()`.
+to `content_hash()`. The comment there, and the text at the top of the file, describe version 1, so
+correct them in your copy.
 
 ## 3. Make a packet
 
@@ -63,8 +65,8 @@ to `content_hash()`.
 python my_producer.py conformance/vectors/producer/v01_decisions_only/envelope.json my-kit/packet
 ```
 
-It prints nothing when it works. It will not write over an existing packet, so delete
-`my-kit/packet` before you run it again.
+It prints nothing when it works. It will not write over an existing packet: it stops with
+`FileExistsError`. Delete `my-kit/packet` before you run it again.
 
 ## 4. Make it a kit
 
@@ -137,6 +139,7 @@ keep the manifest step last. Then watch for these:
 
 - **Times.** Add the rule described at the end of step 2. The conformance kit will not tell you that
   it is missing, because the times in its own inputs are already in the right form.
+- **The manifest's `note`.** It still says "toy host". Describe your own program there.
 - **There are two ways of writing JSON.** Hashes use the compact form with sorted keys. Files on
   disk use a readable layout. Mixing them up is the most common mistake.
 - **Sort files by path,** as plain text, with `/` between the parts on every system.
@@ -147,13 +150,16 @@ When you send a packet, send its verification code by a separate route.
 
 ## 8. Write your own verifier
 
-You can also write the checking side. The conformance kit has test kits that give the verdict a
-verifier should reach on each. Your program should exit with 0 for PASS and 1 for FAIL:
+You can also write the checking side. The conformance kit has a set of test kits, which it calls
+vectors, each with the verdict a verifier should reach. It runs your program on each one, with the
+folder in place of `{kit}`. For some it adds `--expect-root` and a code at the end. Your program
+should exit with 0 for PASS and 1 for FAIL:
 
 ```
 python conformance/run_verifier_vectors.py -- python my_verifier.py "{kit}"
 ```
 
-The last line is `result: PASS` when every verdict was right.
+The last line is `result: PASS` when every verdict was right. The conformance README says more under
+[Checking a verifier](../conformance/README.md#checking-a-verifier).
 
 Copyright 2026 Oversight Proof LLC. Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Credit: OversightProof, https://www.oversightproof.com. The license does not cover our name or logo.
