@@ -38,8 +38,9 @@ You need Python 3.11 or later, and nothing else. In the steps below, type `pytho
 
 1. Open <https://github.com/oversightproof/compare/blob/main/verify.py> and select **Download raw
    file**, the button with a down arrow above the file. Save the file beside `[kit folder]`, not
-   inside it. The folder also holds a copy, but one you download yourself cannot have been changed
-   along with the packet.
+   inside it. The folder also holds a copy, but anyone who changed the packet could have changed that
+   copy too. Get your own from the public repository, and type the address yourself if you are unsure
+   of the link.
 2. Open a terminal in the place where you saved it. On Windows 11, right-click an empty part of that
    folder and choose **Open in Terminal**. On a Mac, open the Terminal app, type `cd` and a space,
    drag the folder onto the window and press Return.

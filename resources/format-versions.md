@@ -14,8 +14,8 @@ a packet that an earlier release accepted.
 **What we would do.** We would aim to describe the change in the changelog, say which versions it
 affects, and explain what to do with packets you already have.
 
-**What you can do.** Keep a copy of the verifier release you used with your packet. It runs
-offline, so it does not depend on us to keep working.
+**What you can do.** Keep a copy of the verifier release you used alongside your packet, outside the
+`packet/` folder. It runs offline, so it does not depend on us to keep working.
 
 This describes our intended practice. It is not a warranty or a contract term, and it may change.
 If you have a signed agreement with us, that agreement controls.

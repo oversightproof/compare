@@ -6,7 +6,8 @@ change needs.
 ## Report a bug or ask for a change
 
 Open an issue on this repository's Issues tab. Say what you ran (the command, or the browser and
-the page), what you expected, and what you got. A small kit that shows the problem helps most.
+the page), what you expected, and what you got. Do not attach a real packet or anyone's data. If a
+kit is needed to show the problem, make one from invented data.
 
 ## Report a vulnerability
 

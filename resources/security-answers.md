@@ -10,8 +10,8 @@ term.
 
 ### Do you receive our data?
 
-No customer product data during normal operation. We receive nothing about your decisions, your
-reviewers or your underlying data.
+We receive nothing about your decisions, your reviewers or your underlying data unless you choose to
+send it to us, for example in a support request.
 
 Source: [Data Processing Statement](https://www.oversightproof.com/data-processing), [Trust and security](https://www.oversightproof.com/trust-and-security)
 

@@ -104,7 +104,7 @@ GLOSSARY_TERMS = {
 #: The official text of CC BY 4.0, https://creativecommons.org/licenses/by/4.0/legalcode.txt.
 CC_BY_SHA256 = "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
 #: The text of format-versions.md, without its license line and the blank line before it.
-FORMAT_VERSIONS_SHA256 = "382b253007e68cf18b10dacfc6f58715ee71f3ce73c2e86a878a28f80aa5448e"
+FORMAT_VERSIONS_SHA256 = "b75cfdac54ec73858e63107489a3095902d3911e43a19142ec4ba5e73d24aa2c"
 
 FENCE = re.compile(r"^ *```(\w*)\n(.*?)^ *```$", re.MULTILINE | re.DOTALL)
 CODE_SPAN = re.compile(r"`([^`\n]+)`")

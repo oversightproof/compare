@@ -73,7 +73,8 @@ Someone who knows the system should fill this in. Only they can know the answers
 
 Column: ____________________
 
-**2. What does each status word mean?** List every word the export uses, and tick one box for each.
+**2. What does each status word mean?** List every word the export uses, and tick every
+box that fits. A word such as 'edited then sent' is both approved and changed.
 
 | Word in the export | Approved | Rejected | Changed | Escalated | Not yet decided |
 | --- | --- | --- | --- | --- | --- |

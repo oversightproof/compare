@@ -194,9 +194,10 @@ registered with, and Python 3.13 must already be in the runner's tool cache, whe
 ## What is in this repository
 
 - `verify.py` — the standalone verifier. Standard library only, no installation, no network use.
-- `LICENSE` — the Apache License, Version 2.0, the grant for everything here.
-- `resources/` — plain documents for people who receive, request or prepare evidence. `LICENSE` does
-  not cover them: each ends with its own license line. See `resources/README.md`.
+- `LICENSE` — the Apache License, Version 2.0, the grant for everything here except
+  `resources/`, whose documents state their own licenses.
+- `resources/` — plain documents for people who receive, request or prepare evidence. See
+  `resources/README.md`.
 - `verify.html` — the browser verifier: the same checks and the same output as `verify.py`,
   in one page that sends nothing. It cannot detect links and does not read timestamp files.
 - `web/verify-core.js` — the page's checks, the readable source of its first script.

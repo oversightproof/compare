@@ -45,7 +45,7 @@ the reviewer edited, overrode, or stopped the automated recommendation.
 
 ## Drift
 
-An oversight measure slipping over time.
+A change over time in an oversight measure, such as coverage.
 
 ## Edit, override and stop
 
