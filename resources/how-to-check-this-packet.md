@@ -8,16 +8,17 @@
 From [your organization], [date]
 
 You have received an evidence packet about [what the packet covers]. It is in the folder
-`[kit folder]`. This note shows how to check, on your own computer, that nothing in it has changed.
-The check is free and needs no account.
+`[kit folder]`. It was made with OversightProof, which turns an organization's own review records
+into evidence that other people can check. This note shows how to check, on your own computer, that
+nothing in the packet has changed. The check is free and needs no account.
 
 ## Before you start
 
 - **Have the verification code ready.** It is 64 characters long, using the digits 0 to 9 and the
-  letters a to f. It was sent to you separately, by [how the code was sent]. If you do not have it,
-  ask [contact].
-- **Unpack the folder** if it came as a .zip file. The folder to check is the one that holds
-  `provenance.json` and a folder named `packet`.
+  letters a to f. The check calls it the root, or root hash. It was sent to you separately, by
+  [how the code was sent]. If you do not have it, ask [contact].
+- **Unpack the folder** if it came as a .zip file. The folder to check, also called the kit, is the
+  one that holds `provenance.json` and a folder named `packet`.
 
 Then check it in a browser or with Python. You do not need to do both.
 
@@ -25,21 +26,24 @@ Then check it in a browser or with Python. You do not need to do both.
 
 1. Open <https://compare.oversightproof.com/verify.html>.
 2. Paste the verification code into the box on the page. Do this first, because the check starts as
-   soon as you choose the folder.
+   soon as you choose the folder. If you chose the folder first, paste the code and choose it again.
 3. Select **Choose the kit folder** and choose `[kit folder]`. Your browser may ask whether the page
    can view or upload the files. Allow it: the page reads them in your browser and uploads nothing.
 4. The page shows PASS or FAIL, and the details below it.
 
 ## Check it with Python
 
-You need Python 3.11 or later, and nothing else.
+You need Python 3.11 or later, and nothing else. In the steps below, type `python3` instead of
+`python` on macOS and Linux. On Windows, try `py` if `python` is not found.
 
-1. Download `verify.py` from <https://github.com/oversightproof/compare> and save it beside
-   `[kit folder]`, not inside it. The folder also holds a copy, but one you download yourself cannot
-   have been changed along with the packet.
-2. Open a terminal in the place where you saved it. Run this command, replacing
-   `[verification code]`, brackets included, with the code you were sent. On macOS and Linux, type
-   `python3` instead of `python`.
+1. Open <https://github.com/oversightproof/compare/blob/main/verify.py> and select **Download raw
+   file**, the button with a down arrow above the file. Save the file beside `[kit folder]`, not
+   inside it. The folder also holds a copy, but one you download yourself cannot have been changed
+   along with the packet.
+2. Open a terminal in the place where you saved it. On Windows 11, right-click an empty part of that
+   folder and choose **Open in Terminal**. On a Mac, open the Terminal app, type `cd` and a space,
+   drag the folder onto the window and press Return.
+3. Run this command. Replace `[verification code]`, brackets included, with the code you were sent.
 
    ```
    python verify.py "[kit folder]" --expect-root [verification code]
@@ -51,7 +55,8 @@ You need Python 3.11 or later, and nothing else.
    PASS: every file matches the manifest, and the root matches the one you supplied ([verification code]).
    ```
 
-3. To see that the check can fail, change one character of the code and run it again.
+4. To see that the check can fail, replace the last character of the code with a different digit and
+   run it again.
 
    ```
    python verify.py "[kit folder]" --expect-root [verification code with one character changed]
@@ -65,7 +70,8 @@ You need Python 3.11 or later, and nothing else.
 
 ## What PASS means
 
-Every file in the packet matches its seal, and the packet is the one whose code you were given.
+No file in the packet has changed since its code was made, and this is the packet that code belongs
+to.
 
 PASS does **not** mean that:
 
@@ -75,21 +81,29 @@ PASS does **not** mean that:
 - the human review was adequate, or any regulation has been met. That judgment belongs to the
   accountable owner.
 
-You may also see:
+Read the rest of the first line, and the lines below it:
 
-- **`PASS (internally consistent)`**: the check ran without the code. It shows only that the packet
-  agrees with itself, which someone who altered it could arrange. Add the code and check again.
-- **`PASS with redaction`**: the sender withheld the records behind the packet. Every other file was
-  checked.
-- **`header:`**: the code covers the packet's files. It does not cover the date and format version
-  written in the packet's manifest.
-- **`not checked:`**: a file that is in the folder but outside the packet. PASS says nothing about
-  it.
+- **`PASS (internally consistent)`** means the check ran without the code. It shows only that the
+  packet agrees with itself, which someone who altered it could arrange. Add the code and check
+  again.
+- **`PASS with redaction`** means the sender withheld the records behind the packet. Every other
+  file was checked.
+- **`header:`** says that the code does not cover the date and format version written in the
+  packet's manifest, its list of files. Someone could change those two without changing the code.
+- **`not checked:`** names a file that is in the folder but outside the packet. PASS says nothing
+  about it, or about four files that come with every kit and are not listed: `LICENSE`,
+  `VERIFY.md`, `provenance.json` and `verify.py`.
 
-## What to do about a FAIL
+## If you do not see PASS
 
-A FAIL names each file that does not match, or shows both codes when they differ. It does not say
-who changed something, or why. Check that you copied the whole code. If it still fails, do not rely
-on the packet, and tell [contact] what the check printed.
+- **It says the root must be 64 characters.** Nothing was checked. The code is incomplete or
+  mistyped, or the brackets are still there.
+- **It says FAIL and that the root does not match the one you supplied.** Compare your code with the
+  one you were sent, character by character. If they are the same, this is not the packet the code
+  belongs to.
+- **It says FAIL and names a file.** That file has changed, or is missing or extra. The check does
+  not say who changed it, or why.
+
+Do not rely on a packet that fails. Tell [contact] what the check printed.
 
 Copyright 2026 Oversight Proof LLC. You may copy, change and use this text for any purpose, without credit.

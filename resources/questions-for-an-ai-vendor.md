@@ -30,7 +30,7 @@ believable than one who cannot.
 
 ## 4. Where did the input come from?
 
-A seal protects what was recorded. It cannot supply what was never recorded.
+A check covers what was recorded. It cannot supply what was never recorded.
 
 - **A good answer:** names the system the records came from, the period they cover, how many there
   are, and what was missing. It also says how many items no person reviewed.
